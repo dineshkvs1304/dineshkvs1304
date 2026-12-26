@@ -1,6 +1,7 @@
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=161b22&height=180&text=DINESH%20KVS&fontColor=58a6ff&fontSize=48&desc=AI%20and%20Machine%20Learning%20%7C%20Python%20%7C%20Backend%20Systems&descColor=58a6ff&descSize=16&descAlignY=72" alt="Dinesh KVS — AI and Machine Learning, Python, Backend Systems"></p>
-<p align="center"><a href="https://github.com/dineshkvs1304?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-161b22?style=for-the-badge&logo=github" alt="Repositories"></a> <a href="mailto:dineshkandyana13@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161b22?style=for-the-badge&logo=gmail" alt="Email"></a></p>
-<p align="center"><strong>Python · FastAPI · LangGraph · RAG · PostgreSQL</strong></p>
+<p align="center"><a href="https://github.com/dineshkvs1304?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-161b22?style=for-the-badge&logo=github" alt="Repositories"></a> <a href="mailto:dineshkandyana13@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161b22?style=for-the-badge&logo=gmail" alt="Email"></a> <a href="https://www.linkedin.com/in/dinesh-kvs/"><img src="https://img.shields.io/badge/LINKEDIN-161b22?style=for-the-badge" alt="LinkedIn"></a></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?color=58A6FF&center=true&width=500&lines=Python+%7C+FastAPI+%7C+LangGraph;RAG+%7C+PostgreSQL" alt="Python, FastAPI, LangGraph, RAG and PostgreSQL"></p>
+
 
 <table><tr><td><h2>Hello, I'm Dinesh</h2><p>Recent CSE graduate building practical projects in AI-assisted workflows, machine-learning research, distributed systems and infrastructure monitoring.</p></td></tr></table>
 
