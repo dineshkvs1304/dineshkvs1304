@@ -1,8 +1,8 @@
-# dinesh kvs
+# Dinesh KVS
 
-**CSE graduate | AI & machine learning | Python**
+**AI & Machine Learning · Python · Backend Systems**
 
-I build practical projects across AI-assisted workflows, machine learning, backend systems and infrastructure monitoring. My interests include data structures, algorithms and real-world problem solving.
+Recent CSE graduate building practical projects across AI-assisted workflows, machine-learning research, distributed systems and infrastructure monitoring.
 
 ---
 
