@@ -5,6 +5,14 @@
 
 <table><tr><td><h2>Hello, I'm Dinesh</h2><p>Recent CSE graduate building practical projects in AI-assisted workflows, machine-learning research, distributed systems and infrastructure monitoring.</p></td></tr></table>
 
+## Education & Experience
+
+**Education:** B.Tech in Computer Science Engineering, Guru Ghasidas University (2022–2026).
+
+**Research:** Summer Research Intern, IIT Kharagpur (May–Jul 2025); point-cloud analysis and LAS file handling.
+
+**Goal:** Software development engineering with an AI/ML foundation.
+
 ## Engineering Stack
 
 | AI & data | Backend & systems | Operations |
@@ -17,4 +25,4 @@
 
 | [Credit Risk Lab](https://github.com/dineshkvs1304/credit-risk-lab) | [AccessFlow](https://github.com/dineshkvs1304/AccessFlow) | [RelayQueue](https://github.com/dineshkvs1304/RelayQueue) |
 | :--- | :--- | :--- |
-| Reproducible machine-learning research for credit risk | Policy-aware enterprise access governance prototype | Distributed job scheduling with FastAPI and PostgreSQL |
+| Compares traditional ML models and a PyTorch neural network for credit risk, with controlled experiments and explainability | Policy-aware access governance prototype using LangGraph, MCP, RAG and semantic validation | Distributed job scheduling and execution with FastAPI, PostgreSQL and SQLAlchemy |
