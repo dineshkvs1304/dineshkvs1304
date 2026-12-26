@@ -1,26 +1,19 @@
-# Dinesh KVS
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=161b22&height=180&text=DINESH%20KVS&fontColor=58a6ff&fontSize=48&desc=AI%20and%20Machine%20Learning%20%7C%20Python%20%7C%20Backend%20Systems&descColor=58a6ff&descSize=16&descAlignY=72" alt="Dinesh KVS — AI and Machine Learning, Python, Backend Systems"></p>
+<p align="center"><a href="https://github.com/dineshkvs1304?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-161b22?style=for-the-badge&logo=github" alt="Repositories"></a> <a href="mailto:dineshkandyana13@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161b22?style=for-the-badge&logo=gmail" alt="Email"></a></p>
+<p align="center"><strong>Python · FastAPI · LangGraph · RAG · PostgreSQL</strong></p>
 
-**AI & Machine Learning · Python · Backend Systems**
+<table><tr><td><h2>Hello, I'm Dinesh</h2><p>Recent CSE graduate building practical projects in AI-assisted workflows, machine-learning research, distributed systems and infrastructure monitoring.</p></td></tr></table>
 
-Recent CSE graduate building practical projects in AI-assisted workflows, machine-learning research, distributed systems and infrastructure monitoring.
+## Engineering Stack
 
----
+| AI & data | Backend & systems | Operations |
+| :--- | :--- | :--- |
+| Agent workflows · RAG | Python · FastAPI | Linux service recovery |
+| LangGraph · MCP | PostgreSQL · SQLAlchemy | Windows diagnostics |
+| Reproducible ML research · semantic policy validation | Distributed job scheduling | Infrastructure monitoring |
 
-## Areas of focus
+## Featured Work
 
-**AI & data** — Agent workflows, RAG, reproducible ML research and semantic policy validation.
-
-**Backend & systems** — Python, FastAPI, PostgreSQL, distributed job scheduling, Linux service recovery and Windows diagnostics.
-
-## Selected projects
-
-### [Credit Risk Lab](https://github.com/dineshkvs1304/credit-risk-lab)
-Machine-learning research on credit default prediction, explainability and model reliability.
-
-### [AccessFlow](https://github.com/dineshkvs1304/AccessFlow)
-A local prototype for policy-aware access governance using LangGraph, MCP and RAG.
-
-### [RelayQueue](https://github.com/dineshkvs1304/RelayQueue)
-Distributed job scheduling and execution with FastAPI and PostgreSQL.
-
-[Browse all repositories](https://github.com/dineshkvs1304?tab=repositories) · More work is pinned below.
+| [Credit Risk Lab](https://github.com/dineshkvs1304/credit-risk-lab) | [AccessFlow](https://github.com/dineshkvs1304/AccessFlow) | [RelayQueue](https://github.com/dineshkvs1304/RelayQueue) |
+| :--- | :--- | :--- |
+| Reproducible machine-learning research for credit risk | Policy-aware enterprise access governance prototype | Distributed job scheduling with FastAPI and PostgreSQL |
