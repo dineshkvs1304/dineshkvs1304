@@ -1,16 +1,24 @@
-## Hi there 👋
+# dinesh kvs
 
-<!--
-**dineshkvs1304/dineshkvs1304** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CSE graduate | AI & machine learning | Python**
 
-Here are some ideas to get you started:
+I build practical projects across AI-assisted workflows, machine learning, backend systems and infrastructure monitoring. My interests include data structures, algorithms and real-world problem solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Areas of work
+
+| AI & data | Backend & systems |
+| --- | --- |
+| Agent workflows, RAG and reproducible ML research | Python, FastAPI, PostgreSQL and distributed job scheduling |
+| LangGraph, MCP and semantic policy validation | Linux service recovery and Windows diagnostics |
+
+## Selected work
+
+**[Credit Risk Lab](https://github.com/dineshkvs1304/credit-risk-lab)** — ML research on credit default prediction, explainability and model reliability.
+
+**[AccessFlow](https://github.com/dineshkvs1304/AccessFlow)** — A local prototype for policy-aware access governance using LangGraph, MCP and RAG.
+
+**[RelayQueue](https://github.com/dineshkvs1304/RelayQueue)** — Distributed job scheduling and execution with FastAPI and PostgreSQL.
+
+More projects are pinned below.
